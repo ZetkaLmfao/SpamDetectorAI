@@ -38,7 +38,3 @@ The dataset `emails_spam.csv` includes the following features:
    ```pip install -r requirements.txt```
 2. Run the script:
     ```python SpamDetectorAI.py```
-
-   
-4. Run the script:
-    ```python SpamDetectorAI.py```
