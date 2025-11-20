@@ -48,12 +48,6 @@ The dataset `emails\_spam.csv` includes the following features:
 
 \- `spam`: Label (0 = not spam, 1 = spam)
 
-
-
-\#
-
-
-
 > You can expand the dataset with more examples or additional features to improve model accuracy.
 
 \- Increase the dataset with more examples (rows in the CSV) and retrain the model.
